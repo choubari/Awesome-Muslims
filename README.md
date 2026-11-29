@@ -200,6 +200,7 @@
 
 - [Open-Mushaf](https://github.com/adelpro/open-mushaf): An open-source Quran Mushaf implementation built with TypeScript, using Next.js, PWA, and TailwindCSS for optimal performance, offline access, and responsive design.
 - [arabic-core](https://github.com/getkirnu/arabic-core): A zero-dependency TypeScript library for Umm al-Qura Hijri ↔ Gregorian date conversion, plus Arabic number-to-words and tashkeel removal. [Preview](https://getkirnu.com/ar/dates/hijri-to-gregorian/)
+- [official-prayer-methods](https://github.com/ahmedabdelhadyit-bit/official-prayer-methods): Prayer-time formulas fitted to the official timetables of Oman (Awqaf), Morocco (Habous) and the UAE (Awqaf), within 1 minute and tested against the published tables. Built on Adhan JS. [Preview](https://mysalattime.com)
 
 ### C#
 

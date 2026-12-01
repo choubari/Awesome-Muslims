@@ -50,6 +50,7 @@
 
 ## Web Apps
 
+- [MasjidHub](https://github.com/sohaibt/MasjidHub): A free, open-source website template any masjid can set up in under an hour. Events, announcements, volunteer signups, and donations are managed from a Google Sheet, with bilingual Arabic and English, daily prayer times, and the Hijri date.
 - [Quranfi](https://github.com/Quranfi-Project/quranfi-web): A modern web application for reading and listening to Quranic verses with translations. Built using React, Vite, TypeScript, and Tailwind CSS, it provides a seamless and elegant experience for users. [Preview](https://www.quranfi.xyz/)
 - [Falah.io](https://github.com/abdessamadbettal/falah): An open-source, privacy-first Islamic toolkit built with Next.js, An all-in-one, zero-ad Islamic suite where all calculations happen locally in your browser. Includes Prayer Times & Adhan alerts, Hijri Smart Calendar, Ramadan Countdown, Hijri ↔ Gregorian Converter, Qibla & Mosque Finders, Al-Qur'an & Tafseer Explorer, 99 Names of Allah, Hisnul Muslim Duas, Zakat & Inheritance Calculators, a Hijri Age tracker, a Quran Card Maker, and an Arabic Date Stamp. [Preview](https://falah.io)
 - [Qafiyah](https://github.com/raaqimorg/qafiyah): The Arabic poetry reference, an open-source catalog of poems and poets. [Preview](https://qafiyah.com)

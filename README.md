@@ -168,6 +168,7 @@
 
 ## AI Tools
 
+- [Moustaqim MCP](https://moustaqim.com/en/ai-connector/): Free public MCP server (`https://moustaqim.com/mcp`, no account) giving Claude, ChatGPT and other AI assistants Quran verses and search, prayer times for 14,700+ cities, Hijri date and Muslim name meanings. [Source](https://github.com/sampositif/moustaqim-js).
 - [Muslim Prayer Reminder MCP](https://chatgpt.com/plugins/plugin_asdk_app_6a9bca660b2c8191a1146aa615cad6f5): Free, open-source MCP tool for calculated daily Muslim prayer times, regional calculation methods, and next-prayer countdowns. [Source and setup](https://github.com/tareq7/muslim-prayer-mcp).
 
 ## Libraries & Plugins
@@ -194,6 +195,7 @@
 ### Javascript
 
 - [Adhan JS](https://github.com/batoulapps/adhan-js): High precision Islamic prayer time library for Javascript
+- [moustaqim](https://github.com/sampositif/moustaqim-js): Offline prayer times, qibla and Hijri date for 14,788 cities (MIT), with an MCP server and a VS Code extension.
 - [Hijri Date Picker](https://github.com/abublihi/hijri-date-picker): A simple and reusble react component for hijir date pickr
 
 ### Typescript

@@ -151,6 +151,7 @@
 ## APIs & Data
 
 - [SalahTable Open Data](https://github.com/xucheng2024/salahtable-open-data): Reproducible 2027 prayer-time CSV data for 307 cities in seven countries, both Asr schools, and six-method comparisons; data CC BY 4.0, generation code MIT. [Preview](https://salahtable.com/open-data)
+- [Qadir Open Data](https://qadir.com/data): CC BY 4.0 CSV datasets covering Ramadan 2027 fasting hours across North American cities, masjid counts by state and province, and Jumu'ah schedule statistics, alongside a public MCP endpoint. [Developers](https://qadir.com/developers)
 - [Qafiyah](https://github.com/raaqimorg/qafiyah): Open-source Arabic poetry data with a free JSON API.
 - [Quran.com API](https://github.com/quran/quran.com-api): Source code of Quran.com's API
 - [Quran API](https://github.com/sutanlab/quran-api): Simple Quran API with Indonesia Tafsir and media audio (murrotal) Syekh. Mishary Rashid Alafasy

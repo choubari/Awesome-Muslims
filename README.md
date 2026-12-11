@@ -97,6 +97,7 @@
 - [LaamMuslimAndroid](https://github.com/luthfiarifin/LaamMuslimAndroid): Project to find out the prayer schedule, reading the quran, etc.
 - [Ayatu Rabbi - Quran](https://github.com/3llomi/AyatuRabbi_Quran): The Easiest app to Read Holy Quran
 - [Al Quran](https://github.com/thefaisalurrehman/Al-Quran): Al Quran is a 100% Free and Open Source App without any Ads. This is a simple (Text based) Quran app for Android.
+- [Muslim Launcher](https://github.com/SadaqahCode/muslim-launcher): An open-source Android launcher designed to help Muslims build a more intentional digital lifestyle. Features prayer times, Hijri calendar, Qibla finder, and Ibadah Mode to encourage mindful app usage. [Website](https://sadaqahcode.com/muslim-launcher/)
 
 ### Flutter
 

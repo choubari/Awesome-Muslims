@@ -195,6 +195,7 @@
 
 - [Adhan JS](https://github.com/batoulapps/adhan-js): High precision Islamic prayer time library for Javascript
 - [Hijri Date Picker](https://github.com/abublihi/hijri-date-picker): A simple and reusble react component for hijir date pickr
+- [OpenHalal](https://github.com/sTUNTOW/openhalal): checks food ingredient lists for pork, alcohol and doubtful additives in 8 languages and explains its verdict; never says halal without a certification label. Same rules and tests in Python. [Preview](https://stuntow.github.io/openhalal/)
 
 ### Typescript
 
@@ -213,6 +214,7 @@
 - [PyQuran](https://github.com/hci-lab/PyQuran): a Python package which provides tools for Quranic Analysis and Arabic texts.
 - [pyIslam](https://github.com/abougouffa/pyIslam) : a Python library to calculate prayer times, hijri date, qiblah direction and more
 - [Python Quran ODOA](https://github.com/Keda87/python-quran-odoa): library to get random ayah within quran surah for supporting "ODOA" (One Day One Ayah) campaign.
+- [OpenHalal](https://github.com/sTUNTOW/openhalal): checks food ingredient lists for pork, alcohol and doubtful additives in 8 languages and explains its verdict (Python and JavaScript, shared rules and tests).
 
 ### Dart & Flutter
 

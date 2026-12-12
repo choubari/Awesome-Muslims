@@ -50,6 +50,7 @@
 
 ## Web Apps
 
+- [MuslimSalat Display](https://github.com/MuslimSalat/muslimsalat-display): Free prayer times screen for mosque TVs, with adhan and iqamah countdowns, Jumu'ah, Hijri date, Ramadan and announcements, in 39 languages, working offline. Web app plus Android TV app. [Preview](https://muslimsalat.github.io/muslimsalat-display/)
 - [Quranfi](https://github.com/Quranfi-Project/quranfi-web): A modern web application for reading and listening to Quranic verses with translations. Built using React, Vite, TypeScript, and Tailwind CSS, it provides a seamless and elegant experience for users. [Preview](https://www.quranfi.xyz/)
 - [Falah.io](https://github.com/abdessamadbettal/falah): An open-source, privacy-first Islamic toolkit built with Next.js, An all-in-one, zero-ad Islamic suite where all calculations happen locally in your browser. Includes Prayer Times & Adhan alerts, Hijri Smart Calendar, Ramadan Countdown, Hijri ↔ Gregorian Converter, Qibla & Mosque Finders, Al-Qur'an & Tafseer Explorer, 99 Names of Allah, Hisnul Muslim Duas, Zakat & Inheritance Calculators, a Hijri Age tracker, a Quran Card Maker, and an Arabic Date Stamp. [Preview](https://falah.io)
 - [Qafiyah](https://github.com/raaqimorg/qafiyah): The Arabic poetry reference, an open-source catalog of poems and poets. [Preview](https://qafiyah.com)
@@ -236,6 +237,10 @@
 - [Quran Image Generator](https://github.com/quran/quran.com-images): a set of scripts that generate Quran page images based on the old madani fonts provided by the King Fahd Quran Complex in Saudi Arabia.
 - [IslamicCLI](https://github.com/IcyDrae/Islamic): a simple, cross-platform command-line application written in C# that provides daily Islamic utilities directly in the terminal.
 - [hijri](https://github.com/UtmostBoundary/hijri): a cal-like command-line tool for Hijri (Islamic) dates — month/year calendars, Gregorian↔Hijri conversion, and Islamic events (Umm al-Qura).
+- [MuslimSalat for Home Assistant](https://github.com/MuslimSalat/muslimsalat-home-assistant): Home Assistant integration with prayer times from your local mosque's own timetable, Qibla, Hijri date, Ramadan and an adhan automation blueprint.
+- [MuslimSalat for Discord](https://github.com/MuslimSalat/muslimsalat-discord): Discord bot (Go) with prayer times from your local mosque's timetable, adhan reminders in any channel, Ramadan, Qibla and the Quran in 100+ translations. [Add to Discord](https://discord.muslimsalat.com)
+- [MuslimSalat for Slack](https://github.com/MuslimSalat/muslimsalat-slack): Slack app (Go) with prayer times, reminders by DM or in a channel, Ramadan, Qibla and the Quran in 100+ translations. [Add to Slack](https://slack.muslimsalat.com)
+- [MuslimSalat Alexa skills](https://github.com/MuslimSalat/muslimsalat-alexa): Self-hosted Alexa skills (Go): prayer times from your local mosque's timetable with prayer reminders, and Quran recitation from Global Quran.
 
 # Assets
 

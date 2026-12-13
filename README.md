@@ -72,6 +72,7 @@
 - [Next Salat](https://github.com/ayoubsousali/next-salat): A simple web app to browse prayer times in Morocco [Preview](https://salat.sousali.com)
 - [Prayer Times & Mosques Finder](https://github.com/jadmadi/prayer-times-mosque-finder): A simple web app get prayer times based on GPS location, and find the nearest Mosques. [Preview](https://ptmf.madi.se/)
 - [Fasting Times](https://github.com/edwgiz/tayyib-fasting-calendar) Calculates Sunnah, voluntary, and prohibited fasting days and times. [Preview](https://calendar.tayyiba.live/)
+- [Islamic TV OS](https://github.com/Islamicdevcoder/islamic-tv-os): A 100% local, open-source Islamic Smart TV launcher, prayer-time dashboard, 604-page Mushaf reader, and customizable audio/video hub in 15 languages with an Android remote app and a standalone browser/PWA mode. [Preview](https://islamicdevcoder.github.io/islamic-tv-os/?demo=1)
 
 
 ## Mobile Apps

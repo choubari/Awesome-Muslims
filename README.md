@@ -133,6 +133,7 @@
 
 ### Javascript
 
+- [SalahNest](https://github.com/MalekMahmouda/salahnest): A free, open-source prayer times, adhan, Quran and Qibla app for Windows, Android and the web. Prayer times are calculated on-device and work offline.
 - [Muezzin](https://github.com/DBChoco/Muezzin): A prayer times and Adhan application for Windows, macOS and GNU/Linux.
 - [Altaqwaa](https://github.com/Alsarmad/Altaqwaa-Islamic-Desktop-Application): An electron-based Azkar/prayer times application for Windows & Linux.
 - [Hisn-al-Muslim](https://github.com/Alsarmad/hisnmuslim_app): An app built upon the "Hisn-al-Muslim" book for azkar from the sunnah of the Prophet Muhammad (ﷺ) for windows & Linux

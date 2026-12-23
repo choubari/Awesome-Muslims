@@ -165,6 +165,7 @@
 - [Sunnah API](https://github.com/sunnah-com/api): The official API of sunnah.com for retrieving information about hadith collections.
 - [Hadith API](https://github.com/fawazahmed0/hadith-api): Free Hadith API Service with Multiple Languages and Multiple Grades
 - [Quran App Data](https://github.com/Mohamed-Nagdy/Quran-App-Data):A list of Quran Suras in jsonn, images, tafaseer, hadith books json.
+- [Zad Quran Data](https://github.com/Ah-Bassiouny/zad-quran-data): Word-by-word timings for 19 Quran recitations (Hafs, Warsh and Qalun) and the line layout of all 604 Madinah Mushaf pages, in JSON. Data under CC BY-NC 4.0, tools under MIT.
 
 ## AI Tools
 

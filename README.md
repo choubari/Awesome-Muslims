@@ -165,6 +165,7 @@
 - [Sunnah API](https://github.com/sunnah-com/api): The official API of sunnah.com for retrieving information about hadith collections.
 - [Hadith API](https://github.com/fawazahmed0/hadith-api): Free Hadith API Service with Multiple Languages and Multiple Grades
 - [Quran App Data](https://github.com/Mohamed-Nagdy/Quran-App-Data):A list of Quran Suras in jsonn, images, tafaseer, hadith books json.
+- [BayanLab Halal Food by State](https://www.kaggle.com/datasets/bayanlab/halal-food-north-america-by-state): Free CSV counting halal restaurants, independent grocers and mosques in each US state and Canadian province, with rates per 100,000 people; CC BY 4.0.
 
 ## AI Tools
 

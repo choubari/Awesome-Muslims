@@ -195,6 +195,7 @@
 
 - [Adhan JS](https://github.com/batoulapps/adhan-js): High precision Islamic prayer time library for Javascript
 - [Hijri Date Picker](https://github.com/abublihi/hijri-date-picker): A simple and reusble react component for hijir date pickr
+- [calculator-express](https://github.com/chfaisal009-crypto/calculator-express): Zero-dependency JavaScript library with zakat (gold or silver nisab), zakat al-Fitr, fidya and kaffarah, waqf, Islamic inheritance (fara'id) and Islamic home finance calculators, plus Gregorian to Hijri conversion (Umm al-Qura). [Preview](https://calculator.express/calculators/islamic/)
 
 ### Typescript
 

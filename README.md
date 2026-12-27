@@ -200,6 +200,7 @@
 
 - [Open-Mushaf](https://github.com/adelpro/open-mushaf): An open-source Quran Mushaf implementation built with TypeScript, using Next.js, PWA, and TailwindCSS for optimal performance, offline access, and responsive design.
 - [arabic-core](https://github.com/getkirnu/arabic-core): A zero-dependency TypeScript library for Umm al-Qura Hijri ↔ Gregorian date conversion, plus Arabic number-to-words and tashkeel removal. [Preview](https://getkirnu.com/ar/dates/hijri-to-gregorian/)
+- [Prayer Times Kit](https://github.com/nxbeeeel/prayer-times-kit): Prayer times, Qibla direction and Hijri dates for JavaScript and TypeScript, with no runtime dependencies. Estimated times are marked as estimates.
 
 ### C#
 

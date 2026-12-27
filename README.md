@@ -169,6 +169,7 @@
 ## AI Tools
 
 - [Muslim Prayer Reminder MCP](https://chatgpt.com/plugins/plugin_asdk_app_6a9bca660b2c8191a1146aa615cad6f5): Free, open-source MCP tool for calculated daily Muslim prayer times, regional calculation methods, and next-prayer countdowns. [Source and setup](https://github.com/tareq7/muslim-prayer-mcp).
+- [IsHalal MCP](https://github.com/thecyberspark/ishalal-mcp): Free MCP server for halal checks on food products, ingredients, E-numbers and UK restaurants, following the school of thought the user chooses. [Preview](https://is-halal.com)
 
 ## Libraries & Plugins
 

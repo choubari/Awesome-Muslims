@@ -87,6 +87,8 @@
 - [Muslim Mate](https://github.com/fekracomputers/MuslimMateAndroid): an android application to organize Muslims life.
 - [Kiblat Campass](https://github.com/najamiqbal/kiblat-Campass-android) : an app to find Quibla Direction.
 - [NoorUlHuda](https://github.com/mirfatif/NoorUlHuda): Noor-Ul-Huda is an offline Quran app with Prayer Time and Duas (supplications).
+- [Afnon](https://github.com/egyjs/afnon-android-tv-launcher): A calm, ad-free Android TV launcher built around prayer times, with adhan voices, Quran radio and a Ramadan mode. Installs from your phone, no accounts or tracking.
+- [Afnon](https://github.com/egyjs/afnon-android-tv-launcher): A calm, ad-free Android TV launcher built around prayer times, with adhan voices, Quran radio and a Ramadan mode. Installs from your phone, no accounts or tracking.
 
 
 ### Kotlin

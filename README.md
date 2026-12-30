@@ -72,6 +72,7 @@
 - [Next Salat](https://github.com/ayoubsousali/next-salat): A simple web app to browse prayer times in Morocco [Preview](https://salat.sousali.com)
 - [Prayer Times & Mosques Finder](https://github.com/jadmadi/prayer-times-mosque-finder): A simple web app get prayer times based on GPS location, and find the nearest Mosques. [Preview](https://ptmf.madi.se/)
 - [Fasting Times](https://github.com/edwgiz/tayyib-fasting-calendar) Calculates Sunnah, voluntary, and prohibited fasting days and times. [Preview](https://calendar.tayyiba.live/)
+- [HomeOS](https://github.com/danialkhilji/HomeOS): A self-hosted family dashboard for a kitchen touchscreen, with prayer times you can match to your mosque's timetable (calculation method, Hanafi or Standard Asr, per-prayer adjustments), the Hijri date and the current prayer highlighted, alongside chores, shopping lists and a family calendar. Runs with Docker on a spare computer at home, with no account, ads or tracking.
 
 
 ## Mobile Apps

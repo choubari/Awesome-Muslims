@@ -169,6 +169,7 @@
 ## AI Tools
 
 - [Muslim Prayer Reminder MCP](https://chatgpt.com/plugins/plugin_asdk_app_6a9bca660b2c8191a1146aa615cad6f5): Free, open-source MCP tool for calculated daily Muslim prayer times, regional calculation methods, and next-prayer countdowns. [Source and setup](https://github.com/tareq7/muslim-prayer-mcp).
+- [Criterion](https://github.com/BalajSaleem/criterion): Open-source AI assistant that answers questions about Islam and shows the Quran, hadith and tafsir behind each answer. Includes an MCP server for Quran and hadith search. [Preview](https://criterion.life)
 
 ## Libraries & Plugins
 
